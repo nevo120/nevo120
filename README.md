@@ -19,7 +19,3 @@ A Python tool for comparing follower and following data, identifying non-recipro
 - **Computer science:** algorithms, data structures, object-oriented programming
 - **Systems:** Nand2Tetris, digital logic, HDL, C++ systems programming coursework
 - **Tools:** Git, GitHub, Linux (WSL), Bash
-
-## Career interests
-
-Open to student opportunities in algorithms, computer vision, software engineering, and computer architecture.
